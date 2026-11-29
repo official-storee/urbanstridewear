@@ -1,29 +1,20 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>UrbanStride</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>UrbanStride</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0e0e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style id="us-style">
 /* Layout: ticker bar, header with cart, "Shop All" title, left filter rail + 4-col grid with front/back photos, cart drawer that sends the order to WhatsApp, hash-routed info pages and a PIN admin */
 :root{
-  --bg:#ffffff; --surface:#f5f5f3; --fg:#121212; --muted:#6b6b68; --line:#e6e6e2;
-  --accent:#d6281f; --accent-fg:#ffffff; --ink:#121212; --ink-fg:#ffffff; --wa:#128c4a; --wa-fg:#ffffff;
-  --ok:#128c4a; --warn:#b45309; --scrim:rgba(0,0,0,.45);
-  --display:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;
-  --body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0e0e0e; --surface:#181817; --fg:#f2f2ef; --muted:#9a9a95; --line:#2a2a28;
-    --accent:#ff5a4f; --accent-fg:#150403; --ink:#f2f2ef; --ink-fg:#0e0e0e; --wa:#22c068; --wa-fg:#04170c;
-    --ok:#3ccf82; --warn:#f0a53a; --scrim:rgba(0,0,0,.65); color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
   --bg:#0e0e0e; --surface:#181817; --fg:#f2f2ef; --muted:#9a9a95; --line:#2a2a28;
   --accent:#ff5a4f; --accent-fg:#150403; --ink:#f2f2ef; --ink-fg:#0e0e0e; --wa:#22c068; --wa-fg:#04170c;
   --ok:#3ccf82; --warn:#f0a53a; --scrim:rgba(0,0,0,.65); color-scheme:dark;
+  --display:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;
+  --body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
+html{background:var(--bg);color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
 a{color:inherit}
@@ -1424,7 +1415,7 @@ button.launchbtn{width:100%;cursor:pointer}
   /* ---------- publish ---------- */
   function buildDoc(){
     var st=JSON.stringify(S).replace(/</g,'\\u003c');
-    var reset=':root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+    var reset=':root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
     var fl=document.querySelector('link[href*="fonts.googleapis.com/css2"]');
     var fonts=fl?fl.getAttribute('href'):'';
     var sc='<'+'/script>';
