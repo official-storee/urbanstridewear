@@ -1894,7 +1894,6 @@ button.launchbtn{width:100%;cursor:pointer}
   function ldFlash(){ldShow();clearTimeout(ldT);ldT=setTimeout(ldHide,650);}
   requestAnimationFrame(function(){var b=document.getElementById('us-bar');if(b)b.style.width='100%';});
   setTimeout(ldHide,20000);
-  window.addEventListener('hashchange',function(){var l=ldEl();if(l&&!l.dataset.boot&&/^#product-/.test(location.hash))ldFlash();});
   var sbCached=null;
   function sbCacheSet(d){try{localStorage.setItem('us.sb.cache',JSON.stringify(d));}catch(e){}}
   var sbFall=null;
